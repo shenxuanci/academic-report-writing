@@ -1,4 +1,4 @@
 interface:
-  display_name: "本科实验报告写作与审校"
+  display_name: "本科理工科实验报告写作与审校"
   short_description: "依据实验记录撰写、润色和终审课程报告，保留分析深度，写出自然中文"
   default_prompt: "请用 $academic-report-writing 对照任务书和实验记录审查我的报告，给出有依据的修改建议。"

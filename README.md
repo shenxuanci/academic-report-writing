@@ -29,3 +29,11 @@ git clone https://github.com/shenxuanci/academic-report-writing.git .agents/skil
 ## 写作与审校指南
 
 [技能说明](SKILL.md) · [报告结构](references/report-structure.md) · [中文表达](references/writing-style.md) · [如何判断防御性表达](references/defensive-writing.md) · [终审方法](references/final-review.md)
+
+## 如何决定分析深度
+
+同样是实测增益低于理论值，若只要求比较，给出偏差就够了。若要解释差异，技能会结合负载、工作状态和测量条件检查原因。参数足够时估算影响量级，缺少记录时保留有依据的判断。
+
+按问题查阅[跨学科分析方法](references/analysis-methods.md)、[误差分析](references/error-analysis.md)和[推理与结论](references/reasoning-and-conclusions.md)。独立提示词适合直接复制。技能版还能按需查阅完整指南。
+
+[测试案例](evals/cases.json) · [评测方法](evals/rubric.md) · [回归记录](evals/results.md)
