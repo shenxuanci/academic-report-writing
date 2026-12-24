@@ -6,11 +6,7 @@
 
 可以直接复制[通用提示词](prompts/universal-prompt.md)到对话中，再附上任务书、实验记录和需要修改的段落。
 
-如果使用 Codex，可在项目根目录运行以下命令安装到当前项目。重新打开 Codex 会话后，输入 `$academic-report-writing` 调用。
-
-```sh
-git clone https://github.com/shenxuanci/academic-report-writing.git .agents/skills/academic-report-writing
-```
+使用本地压缩包时，将解压得到的 academic-report-writing 文件夹放入项目的 .agents/skills/ 目录，确保 SKILL.md 位于该文件夹的第一层。重新打开会话后可以直接描述写作任务，或输入 `$academic-report-writing`。已经安装过的用户请先核对版本，避免同名副本干扰选择。
 
 ## 调用示例
 
@@ -36,4 +32,14 @@ git clone https://github.com/shenxuanci/academic-report-writing.git .agents/skil
 
 按问题查阅[跨学科分析方法](references/analysis-methods.md)、[误差分析](references/error-analysis.md)和[推理与结论](references/reasoning-and-conclusions.md)。独立提示词适合直接复制。技能版还能按需查阅完整指南。
 
-[测试案例](evals/cases.json) · [评测方法](evals/rubric.md) · [回归记录](evals/results.md)
+## 长报告与审阅
+
+复杂报告在允许写入时使用[项目记录](references/project-context.md)维护要求、数据出处和已确认的更正。普通句段润色和只读终审不建档。交稿前请将 .report-context 留在工作目录，不随成稿发送。
+
+完整交付默认包含独立读者与原始材料核对。独立环境不可用时会说明实际检查范围。最终决定以材料为准，可以不改原文。例如只改一段时，可以核对引用它的图表，但不会顺手改写其他章节。
+
+## 如何复核
+
+查看[验收条件](evals/acceptance.md)、[短题评分](evals/rubric.md)和[本轮结果](evals/current.md)。[旧版结果](evals/results.md)仅供追溯。通用提示词不自带文件权限或独立会话能力。
+
+设计参考了 [Doc Coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) 的读者测试、[Humanizer](https://github.com/blader/humanizer) 的语义保护、[Scientific Writing](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-writing) 的证据区分和 [Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) 的版本对照方法。
