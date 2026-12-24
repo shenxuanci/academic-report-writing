@@ -40,6 +40,6 @@
 
 ## 如何复核
 
-查看[验收条件](evals/acceptance.md)、[短题评分](evals/rubric.md)和[本轮结果](evals/current.md)。[旧版结果](evals/results.md)仅供追溯。通用提示词不自带文件权限或独立会话能力。
+查看[验收条件](evals/acceptance.md)、[短题评分](evals/rubric.md)和[本轮结果](evals/review.md)及[六道情境题实答](evals/context-results.md)。[上轮结果](evals/current.md)和[早期结果](evals/results.md)仅供追溯。通用提示词不自带文件权限或独立会话能力。
 
 设计参考了 [Doc Coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) 的读者测试、[Humanizer](https://github.com/blader/humanizer) 的语义保护、[Scientific Writing](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-writing) 的证据区分和 [Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) 的版本对照方法。
